@@ -1,0 +1,5 @@
+customtkinter==5.2.0
+openpyxl==3.1.2
+pywin32==306
+xlwings==0.30.4
+pyautogui==0.9.54

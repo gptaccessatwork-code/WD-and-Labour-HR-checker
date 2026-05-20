@@ -1,0 +1,764 @@
+14:52:56  INFO      Loaded 29 item(s) from 'items.xlsx'.
+14:52:56  INFO      ====== WebDriver manager ======
+14:52:57  INFO      Get LATEST geckodriver version for None firefox
+14:52:58  INFO      Getting latest mozilla release info for v0.36.0
+14:52:59  INFO      About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.36.0/geckodriver-v0.36.0-win64.zip
+14:53:00  INFO      Driver downloading response is 200
+14:53:01  INFO      Get LATEST geckodriver version for None firefox
+14:53:02  INFO      Get LATEST geckodriver version for None firefox
+14:53:03  INFO      Driver has been saved in cache [C:\Users\kmageshkumar\.wdm\drivers\geckodriver\win64\v0.36.0]
+14:53:10  INFO      Opening Oracle Cloud…
+14:53:14  INFO      Login page detected – logging in automatically…
+14:53:14  INFO        ► [Username field                ]  tag=input     id=okta-signin-username  title=–  alt=–  aria=–
+14:53:15  INFO        ► [Next / Continue               ]  tag=input     id=okta-signin-submit  title=–  alt=–  aria=–
+14:53:15  INFO        ► [Password field                ]  tag=input     id=okta-signin-password  title=–  alt=–  aria=–
+14:53:16  INFO        ► [Sign In                       ]  tag=input     id=okta-signin-submit  title=–  alt=–  aria=–
+14:53:19  INFO      Login complete.
+14:53:19  INFO      Opening Manage Work Definitions…
+14:53:23  INFO        ► [Favorites star                ]  tag=a         id=pt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+14:53:25  INFO        ► [Manage Work Definitions       ]  tag=a         id=pt1:_UISfpr1:0:itr1_RI:0:cl3_RI  title=Manage Work Definitions  alt=–  aria=–
+14:53:27  INFO      Manage Work Definitions loaded.
+14:53:27  INFO      Item 1 / 29
+14:53:27  INFO      ──────────────────────────────────────────────────
+14:53:27  INFO      Processing: 4022-717-3244
+14:53:27  INFO      Searching for: 4022-717-3244
+14:53:28  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+14:53:29  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+14:53:30  INFO      Waiting for search results…
+14:54:00  WARNING   No results for 4022-717-3244 – skipping.
+14:54:00  INFO      Item 2 / 29
+14:54:00  INFO      ──────────────────────────────────────────────────
+14:54:00  INFO      Processing: 4022-728-1237
+14:54:00  INFO      Searching for: 4022-728-1237
+14:54:00  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+14:54:02  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+14:54:02  INFO      Waiting for search results…
+14:54:33  WARNING   No results for 4022-728-1237 – skipping.
+14:54:33  INFO      Item 3 / 29
+14:54:33  INFO      ──────────────────────────────────────────────────
+14:54:33  INFO      Processing: 416742R02-DG-GPA
+14:54:33  INFO      Searching for: 416742R02-DG-GPA
+14:54:33  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=4022-728-1237  alt=–  aria= Item
+14:54:34  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+14:54:35  INFO      Waiting for search results…
+14:54:42  INFO      Opening Main (version=1, prod_priority=1).
+14:54:42  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:0:cl1  title=–  alt=–  aria=–
+14:54:47  INFO      Work Definition editor loaded.
+14:54:47  INFO      Double-clicking Kitting operation…
+14:54:49  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+14:54:52  INFO      Kitting expanded.
+14:54:52  INFO      Checking for Items sub-box in Kitting…
+14:54:52  INFO      Items sub-box found – deleting.
+14:54:52  INFO      Step 9: clicking 'Done Collect' tick…
+14:54:52  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+14:54:52  INFO      Step 9: waiting for canvas to settle after tick click…
+14:54:56  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+14:54:56  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+14:54:59  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+14:54:59  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+14:54:59  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:55:02  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+14:55:05  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:55:06  INFO      Step 10: waiting for Delete confirmation dialog…
+14:55:07  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+14:55:07  INFO      Waiting for Items sub-box to disappear…
+14:55:11  INFO      Items deleted.
+14:55:11  INFO      Collecting all direct children…
+14:55:11  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+14:55:13  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:55:14  INFO      Right-panel basket populated.
+14:55:14  INFO      Collection complete.
+14:55:14  INFO      Assigning basket to Kitting…
+14:55:14  INFO      Step 14: right-clicking right-panel basket…
+14:55:14  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:55:15  WARNING   Step 'assign_basket' attempt 1/3 failed: Message: The element with the reference 8b34d3db-7f02-4428-a5ec-0953485db185 is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+StaleElementReferenceError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:814:5
+getKnownElement@chrome://remote/content/marionette/json.sys.mjs:412:11
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:270:20
+cloneObject/result<@chrome://remote/content/marionette/json.sys.mjs:53:52
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:53:25
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:59:24
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+json.deserialize@chrome://remote/content/marionette/json.sys.mjs:302:10
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:174:30
+
+14:55:17  INFO      Step 14: right-clicking right-panel basket…
+14:55:17  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:55:20  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+14:55:22  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:55:23  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+14:55:33  INFO      Step 15: dialog open — clicking OK…
+14:55:33  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+14:55:33  INFO      Waiting for Assign dialog to close…
+14:55:41  INFO      Assignment complete.
+14:55:41  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+14:55:41  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+14:55:42  INFO      Verification: counting bold 'Items' text nodes in canvas…
+14:55:42  INFO      Bold 'Items' node count: 1
+14:55:42  INFO      ✓ Verification passed for 416742R02-DG-GPA (Items count = 1).
+14:55:42  INFO      Save and Close…
+14:55:42  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:cb2  title=–  alt=–  aria=–
+14:55:46  INFO      Returned to search page.
+14:55:47  INFO      Opening Manage Work Definitions…
+14:55:47  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+14:55:48  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+14:55:48  INFO      Manage Work Definitions loaded.
+14:55:48  INFO      ✓  416742R02-DG-GPA complete.
+14:55:48  INFO      Item 4 / 29
+14:55:48  INFO      ──────────────────────────────────────────────────
+14:55:48  INFO      Processing: 416742R02-DG-GPB
+14:55:48  INFO      Searching for: 416742R02-DG-GPB
+14:55:49  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+14:55:50  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+14:55:51  INFO      Waiting for search results…
+14:55:59  INFO      Opening Main (version=1, prod_priority=1).
+14:55:59  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:1:cl1  title=–  alt=–  aria=–
+14:56:02  INFO      Work Definition editor loaded.
+14:56:02  INFO      Double-clicking Kitting operation…
+14:56:02  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+14:56:05  INFO      Kitting expanded.
+14:56:05  INFO      Checking for Items sub-box in Kitting…
+14:56:05  INFO      Items sub-box found – deleting.
+14:56:05  INFO      Step 9: clicking 'Done Collect' tick…
+14:56:05  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+14:56:05  INFO      Step 9: waiting for canvas to settle after tick click…
+14:56:08  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+14:56:08  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+14:56:12  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+14:56:12  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+14:56:12  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:56:15  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+14:56:17  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:56:19  INFO      Step 10: waiting for Delete confirmation dialog…
+14:56:19  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+14:56:20  INFO      Waiting for Items sub-box to disappear…
+14:56:23  INFO      Items deleted.
+14:56:23  INFO      Collecting all direct children…
+14:56:23  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+14:56:26  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:56:26  INFO      Right-panel basket populated.
+14:56:26  INFO      Collection complete.
+14:56:26  INFO      Assigning basket to Kitting…
+14:56:26  INFO      Step 14: right-clicking right-panel basket…
+14:56:26  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:56:27  WARNING   Step 'assign_basket' attempt 1/3 failed: Message: The element with the reference 21ae90c3-ed6a-4423-96fe-787a856adefc is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+StaleElementReferenceError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:814:5
+getKnownElement@chrome://remote/content/marionette/json.sys.mjs:412:11
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:270:20
+cloneObject/result<@chrome://remote/content/marionette/json.sys.mjs:53:52
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:53:25
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:59:24
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+json.deserialize@chrome://remote/content/marionette/json.sys.mjs:302:10
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:174:30
+
+14:56:29  INFO      Step 14: right-clicking right-panel basket…
+14:56:29  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:56:32  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+14:56:34  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:56:36  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+14:56:44  INFO      Step 15: dialog open — clicking OK…
+14:56:44  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+14:56:45  INFO      Waiting for Assign dialog to close…
+14:56:51  INFO      Assignment complete.
+14:56:51  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+14:56:51  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+14:56:53  INFO      Verification: counting bold 'Items' text nodes in canvas…
+14:56:53  INFO      Bold 'Items' node count: 1
+14:56:53  INFO      ✓ Verification passed for 416742R02-DG-GPB (Items count = 1).
+14:56:53  INFO      Save and Close…
+14:56:53  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:cb2  title=–  alt=–  aria=–
+14:56:55  INFO      Returned to search page.
+14:56:56  INFO      Opening Manage Work Definitions…
+14:56:56  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+14:56:57  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+14:56:57  INFO      Manage Work Definitions loaded.
+14:56:57  INFO      ✓  416742R02-DG-GPB complete.
+14:56:57  INFO      Item 5 / 29
+14:56:57  INFO      ──────────────────────────────────────────────────
+14:56:57  INFO      Processing: 420954R10-DG-GPB
+14:56:57  INFO      Searching for: 420954R10-DG-GPB
+14:56:58  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+14:56:59  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+14:57:00  INFO      Waiting for search results…
+14:57:07  INFO      Opening Main (version=1, prod_priority=1).
+14:57:07  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:1:cl1  title=–  alt=–  aria=–
+14:57:10  INFO      Work Definition editor loaded.
+14:57:10  INFO      Double-clicking Kitting operation…
+14:57:10  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+14:57:13  INFO      Kitting expanded.
+14:57:13  INFO      Checking for Items sub-box in Kitting…
+14:57:13  INFO      Items sub-box found – deleting.
+14:57:13  INFO      Step 9: clicking 'Done Collect' tick…
+14:57:13  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+14:57:13  INFO      Step 9: waiting for canvas to settle after tick click…
+14:57:16  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+14:57:16  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+14:57:20  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+14:57:20  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+14:57:20  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:57:23  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+14:57:25  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:57:27  INFO      Step 10: waiting for Delete confirmation dialog…
+14:57:27  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+14:57:28  INFO      Waiting for Items sub-box to disappear…
+14:57:31  INFO      Items deleted.
+14:57:31  INFO      Collecting all direct children…
+14:57:31  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+14:57:33  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:57:34  INFO      Right-panel basket populated.
+14:57:34  INFO      Collection complete.
+14:57:34  INFO      Assigning basket to Kitting…
+14:57:34  INFO      Step 14: right-clicking right-panel basket…
+14:57:34  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:57:34  WARNING   Step 'assign_basket' attempt 1/3 failed: Message: The element with the reference 138bd8b1-6e86-4bd3-b5df-9d2a2af315eb is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+StaleElementReferenceError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:814:5
+getKnownElement@chrome://remote/content/marionette/json.sys.mjs:412:11
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:270:20
+cloneObject/result<@chrome://remote/content/marionette/json.sys.mjs:53:52
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:53:25
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:59:24
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+json.deserialize@chrome://remote/content/marionette/json.sys.mjs:302:10
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:174:30
+
+14:57:36  INFO      Step 14: right-clicking right-panel basket…
+14:57:36  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:57:39  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+14:57:41  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:57:43  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+14:57:53  INFO      Step 15: dialog open — clicking OK…
+14:57:53  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+14:57:54  INFO      Waiting for Assign dialog to close…
+14:58:00  INFO      Assignment complete.
+14:58:00  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+14:58:00  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+14:58:02  INFO      Verification: counting bold 'Items' text nodes in canvas…
+14:58:02  INFO      Bold 'Items' node count: 1
+14:58:02  INFO      ✓ Verification passed for 420954R10-DG-GPB (Items count = 1).
+14:58:02  INFO      Save and Close…
+14:58:02  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:cb2  title=–  alt=–  aria=–
+14:58:05  INFO      Returned to search page.
+14:58:06  INFO      Opening Manage Work Definitions…
+14:58:06  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+14:58:06  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+14:58:07  INFO      Manage Work Definitions loaded.
+14:58:07  INFO      ✓  420954R10-DG-GPB complete.
+14:58:07  INFO      Item 6 / 29
+14:58:07  INFO      ──────────────────────────────────────────────────
+14:58:07  INFO      Processing: 423331R01-ZG-GPC
+14:58:07  INFO      Searching for: 423331R01-ZG-GPC
+14:58:08  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+14:58:09  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+14:58:09  INFO      Waiting for search results…
+14:58:17  INFO      Opening Main (version=1, prod_priority=1).
+14:58:17  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:1:cl1  title=–  alt=–  aria=–
+14:58:20  INFO      Work Definition editor loaded.
+14:58:20  INFO      Double-clicking Kitting operation…
+14:58:21  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+14:58:24  INFO      Kitting expanded.
+14:58:24  INFO      Checking for Items sub-box in Kitting…
+14:58:24  INFO      Items sub-box found – deleting.
+14:58:24  INFO      Step 9: clicking 'Done Collect' tick…
+14:58:24  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+14:58:24  INFO      Step 9: waiting for canvas to settle after tick click…
+14:58:27  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+14:58:27  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+14:58:31  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+14:58:31  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+14:58:31  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:58:34  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+14:58:36  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:58:38  INFO      Step 10: waiting for Delete confirmation dialog…
+14:58:38  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+14:58:39  INFO      Waiting for Items sub-box to disappear…
+14:58:41  INFO      Items deleted.
+14:58:41  INFO      Collecting all direct children…
+14:58:41  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+14:58:44  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:58:44  INFO      Right-panel basket populated.
+14:58:44  INFO      Collection complete.
+14:58:44  INFO      Assigning basket to Kitting…
+14:58:44  INFO      Step 14: right-clicking right-panel basket…
+14:58:44  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:58:45  WARNING   Step 'assign_basket' attempt 1/3 failed: Message: The element with the reference 0b4db133-7203-49a8-85da-bc9165713458 is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+StaleElementReferenceError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:814:5
+getKnownElement@chrome://remote/content/marionette/json.sys.mjs:412:11
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:270:20
+cloneObject/result<@chrome://remote/content/marionette/json.sys.mjs:53:52
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:53:25
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:59:24
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+json.deserialize@chrome://remote/content/marionette/json.sys.mjs:302:10
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:174:30
+
+14:58:47  INFO      Step 14: right-clicking right-panel basket…
+14:58:47  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+14:58:50  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+14:58:52  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+14:58:54  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+14:59:03  INFO      Step 15: dialog open — clicking OK…
+14:59:03  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+14:59:04  INFO      Waiting for Assign dialog to close…
+14:59:11  INFO      Assignment complete.
+14:59:11  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+14:59:11  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+14:59:12  INFO      Verification: counting bold 'Items' text nodes in canvas…
+14:59:12  INFO      Bold 'Items' node count: 1
+14:59:12  INFO      ✓ Verification passed for 423331R01-ZG-GPC (Items count = 1).
+14:59:12  INFO      Save and Close…
+14:59:12  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:cb2  title=–  alt=–  aria=–
+14:59:15  INFO      Returned to search page.
+15:18:17  INFO      Loaded 6 item(s) from 'items.xlsx'.
+15:18:17  INFO      ====== WebDriver manager ======
+15:18:19  INFO      Get LATEST geckodriver version for None firefox
+15:18:20  INFO      Getting latest mozilla release info for v0.36.0
+15:18:21  INFO      About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.36.0/geckodriver-v0.36.0-win64.zip
+15:18:22  INFO      Driver downloading response is 200
+15:18:23  INFO      Get LATEST geckodriver version for None firefox
+15:18:24  INFO      Get LATEST geckodriver version for None firefox
+15:18:26  INFO      Driver has been saved in cache [C:\Users\kmageshkumar\.wdm\drivers\geckodriver\win64\v0.36.0]
+15:18:32  INFO      Opening Oracle Cloud…
+15:18:37  INFO      Login page detected – logging in automatically…
+15:18:38  INFO        ► [Username field                ]  tag=input     id=okta-signin-username  title=–  alt=–  aria=–
+15:18:38  INFO        ► [Next / Continue               ]  tag=input     id=okta-signin-submit  title=–  alt=–  aria=–
+15:18:39  INFO        ► [Password field                ]  tag=input     id=okta-signin-password  title=–  alt=–  aria=–
+15:18:39  INFO        ► [Sign In                       ]  tag=input     id=okta-signin-submit  title=–  alt=–  aria=–
+15:18:43  INFO      Login complete.
+15:18:43  INFO      Opening Manage Work Definitions…
+15:18:47  INFO        ► [Favorites star                ]  tag=a         id=pt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+15:18:48  INFO        ► [Manage Work Definitions       ]  tag=a         id=pt1:_UISfpr1:0:itr1_RI:0:cl3_RI  title=Manage Work Definitions  alt=–  aria=–
+15:18:50  INFO      Manage Work Definitions loaded.
+15:18:50  INFO      Item 1 / 6
+15:18:50  INFO      ──────────────────────────────────────────────────
+15:18:50  INFO      Processing: 510383-DG-GPB
+15:18:50  INFO      Searching for: 510383-DG-GPB
+15:18:51  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+15:18:52  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+15:18:53  INFO      Waiting for search results…
+15:19:04  INFO      Opening Main (version=1, prod_priority=1).
+15:19:04  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:0:cl1  title=–  alt=–  aria=–
+15:19:07  INFO      Work Definition editor loaded.
+15:19:07  INFO      Double-clicking Kitting operation…
+15:19:09  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+15:19:11  INFO      Kitting expanded.
+15:19:11  INFO      Checking for Items sub-box in Kitting…
+15:19:11  INFO      Items sub-box found – deleting.
+15:19:11  INFO      Step 9: clicking 'Done Collect' tick…
+15:19:12  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+15:19:12  INFO      Step 9: waiting for canvas to settle after tick click…
+15:19:15  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+15:19:15  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+15:19:19  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+15:19:19  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+15:19:19  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:19:22  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:19:24  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:19:26  INFO      Step 10: waiting for Delete confirmation dialog…
+15:19:27  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+15:19:27  INFO      Waiting for Items sub-box to disappear…
+15:19:31  INFO      Items deleted.
+15:19:31  INFO      Collecting all direct children…
+15:19:31  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+15:19:33  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:19:34  INFO      Right-panel basket populated.
+15:19:34  INFO      Collection complete.
+15:19:34  INFO      Assigning basket to Kitting…
+15:19:34  INFO      Step 14: right-clicking right-panel basket…
+15:19:34  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:19:34  WARNING   Step 'assign_basket' attempt 1/3 failed: Message: The element with the reference bbe8a754-1446-400d-a127-c1e9c29fa0a8 is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+StaleElementReferenceError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:814:5
+getKnownElement@chrome://remote/content/marionette/json.sys.mjs:412:11
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:270:20
+cloneObject/result<@chrome://remote/content/marionette/json.sys.mjs:53:52
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:53:25
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:59:24
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+json.deserialize@chrome://remote/content/marionette/json.sys.mjs:302:10
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:174:30
+
+15:19:36  INFO      Step 14: right-clicking right-panel basket…
+15:19:36  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:19:39  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:19:41  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:19:43  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+15:20:06  INFO      Step 15: dialog open — clicking OK…
+15:20:06  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+15:20:07  INFO      Waiting for Assign dialog to close…
+15:20:27  INFO      Assignment complete.
+15:20:27  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+15:20:27  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+15:20:29  INFO      Verification: counting bold 'Items' text nodes in canvas…
+15:20:29  INFO      Bold 'Items' node count: 1
+15:20:29  INFO      ✓ Verification passed for 510383-DG-GPB (Items count = 1).
+15:20:29  INFO      Save and Close…
+15:20:29  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt3:0:AP1:cb2  title=–  alt=–  aria=–
+15:20:33  INFO      Returned to search page.
+15:20:34  INFO      Opening Manage Work Definitions…
+15:20:34  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+15:20:35  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+15:20:36  INFO      Manage Work Definitions loaded.
+15:20:36  INFO      ✓  510383-DG-GPB complete.
+15:20:36  INFO      Item 2 / 6
+15:20:36  INFO      ──────────────────────────────────────────────────
+15:20:36  INFO      Processing: 510383-DG-GPC
+15:20:36  INFO      Searching for: 510383-DG-GPC
+15:20:36  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+15:20:38  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+15:20:38  INFO      Waiting for search results…
+15:20:46  INFO      Opening Main (version=1, prod_priority=1).
+15:20:46  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:1:cl1  title=–  alt=–  aria=–
+15:20:49  INFO      Work Definition editor loaded.
+15:20:49  INFO      Double-clicking Kitting operation…
+15:20:50  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+15:20:53  INFO      Kitting expanded.
+15:20:53  INFO      Checking for Items sub-box in Kitting…
+15:20:53  INFO      Items sub-box found – deleting.
+15:20:53  INFO      Step 9: clicking 'Done Collect' tick…
+15:20:53  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+15:20:53  INFO      Step 9: waiting for canvas to settle after tick click…
+15:20:56  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+15:20:56  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+15:21:00  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+15:21:00  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+15:21:00  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:21:03  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:21:05  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:21:07  INFO      Step 10: waiting for Delete confirmation dialog…
+15:21:07  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+15:21:08  INFO      Waiting for Items sub-box to disappear…
+15:21:11  INFO      Items deleted.
+15:21:11  INFO      Collecting all direct children…
+15:21:11  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+15:21:14  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:21:14  INFO      Right-panel basket populated.
+15:21:14  INFO      Collection complete.
+15:21:14  INFO      Assigning basket to Kitting…
+15:21:14  INFO      Step 14: right-clicking right-panel basket…
+15:21:14  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:21:15  WARNING   Step 'assign_basket' attempt 1/3 failed: Message: The element with the reference ea1d4467-58be-49bc-9a91-22e8a0b51b7a is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+StaleElementReferenceError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:814:5
+getKnownElement@chrome://remote/content/marionette/json.sys.mjs:412:11
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:270:20
+cloneObject/result<@chrome://remote/content/marionette/json.sys.mjs:53:52
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:53:25
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:59:24
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+json.deserialize@chrome://remote/content/marionette/json.sys.mjs:302:10
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:174:30
+
+15:21:17  INFO      Step 14: right-clicking right-panel basket…
+15:21:17  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:21:20  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:21:22  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:21:24  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+15:21:44  INFO      Step 15: dialog open — clicking OK…
+15:21:44  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+15:21:45  INFO      Waiting for Assign dialog to close…
+15:22:00  INFO      Assignment complete.
+15:22:00  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+15:22:00  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+15:22:02  INFO      Verification: counting bold 'Items' text nodes in canvas…
+15:22:02  INFO      Bold 'Items' node count: 1
+15:22:02  INFO      ✓ Verification passed for 510383-DG-GPC (Items count = 1).
+15:22:02  INFO      Save and Close…
+15:22:02  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt4:0:AP1:cb2  title=–  alt=–  aria=–
+15:22:05  INFO      Returned to search page.
+15:22:06  INFO      Opening Manage Work Definitions…
+15:22:06  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+15:22:07  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+15:22:08  INFO      Manage Work Definitions loaded.
+15:22:08  INFO      ✓  510383-DG-GPC complete.
+15:22:08  INFO      Item 3 / 6
+15:22:08  INFO      ──────────────────────────────────────────────────
+15:22:08  INFO      Processing: 511415-DG-GPA
+15:22:08  INFO      Searching for: 511415-DG-GPA
+15:22:08  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+15:22:10  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+15:22:10  INFO      Waiting for search results…
+15:22:17  INFO      Opening Main (version=1, prod_priority=1).
+15:22:17  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:1:cl1  title=–  alt=–  aria=–
+15:22:20  INFO      Work Definition editor loaded.
+15:22:20  INFO      Double-clicking Kitting operation…
+15:22:21  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+15:22:23  INFO      Kitting expanded.
+15:22:23  INFO      Checking for Items sub-box in Kitting…
+15:22:23  INFO      Items sub-box found – deleting.
+15:22:23  INFO      Step 9: clicking 'Done Collect' tick…
+15:22:23  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+15:22:24  INFO      Step 9: waiting for canvas to settle after tick click…
+15:22:27  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+15:22:27  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+15:22:31  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+15:22:31  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+15:22:31  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:22:34  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:22:36  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:22:38  INFO      Step 10: waiting for Delete confirmation dialog…
+15:22:38  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+15:22:38  INFO      Waiting for Items sub-box to disappear…
+15:22:42  INFO      Items deleted.
+15:22:42  INFO      Collecting all direct children…
+15:22:42  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+15:22:44  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:22:45  INFO      Right-panel basket populated.
+15:22:45  INFO      Collection complete.
+15:22:45  INFO      Assigning basket to Kitting…
+15:22:45  INFO      Step 14: right-clicking right-panel basket…
+15:22:45  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:22:46  WARNING   Step 'assign_basket' attempt 1/3 failed: Message: The element with the reference 964592ed-9e1c-45f7-ac96-21c9f396d33b is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+StaleElementReferenceError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:814:5
+getKnownElement@chrome://remote/content/marionette/json.sys.mjs:412:11
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:270:20
+cloneObject/result<@chrome://remote/content/marionette/json.sys.mjs:53:52
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:53:25
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:59:24
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+json.deserialize@chrome://remote/content/marionette/json.sys.mjs:302:10
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:174:30
+
+15:22:48  INFO      Step 14: right-clicking right-panel basket…
+15:22:48  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:22:51  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:22:53  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:22:54  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+15:23:14  INFO      Step 15: dialog open — clicking OK…
+15:23:14  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+15:23:14  INFO      Waiting for Assign dialog to close…
+15:23:26  INFO      Assignment complete.
+15:23:26  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+15:23:26  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+15:23:27  INFO      Verification: counting bold 'Items' text nodes in canvas…
+15:23:27  INFO      Bold 'Items' node count: 1
+15:23:27  INFO      ✓ Verification passed for 511415-DG-GPA (Items count = 1).
+15:23:27  INFO      Save and Close…
+15:23:27  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt5:0:AP1:cb2  title=–  alt=–  aria=–
+15:23:30  INFO      Returned to search page.
+15:23:31  INFO      Opening Manage Work Definitions…
+15:23:31  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+15:23:32  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+15:23:32  INFO      Manage Work Definitions loaded.
+15:23:32  INFO      ✓  511415-DG-GPA complete.
+15:23:32  INFO      Item 4 / 6
+15:23:32  INFO      ──────────────────────────────────────────────────
+15:23:32  INFO      Processing: 511415-DG-GPB
+15:23:32  INFO      Searching for: 511415-DG-GPB
+15:23:33  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+15:23:34  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+15:23:35  INFO      Waiting for search results…
+15:23:44  INFO      Opening Main (version=1, prod_priority=1).
+15:23:44  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:1:cl1  title=–  alt=–  aria=–
+15:23:47  INFO      Work Definition editor loaded.
+15:23:47  INFO      Double-clicking Kitting operation…
+15:23:47  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+15:23:50  INFO      Kitting expanded.
+15:23:50  INFO      Checking for Items sub-box in Kitting…
+15:23:50  INFO      Items sub-box found – deleting.
+15:23:50  INFO      Step 9: clicking 'Done Collect' tick…
+15:23:50  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+15:23:51  INFO      Step 9: waiting for canvas to settle after tick click…
+15:23:54  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+15:23:54  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+15:23:58  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+15:23:58  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+15:23:58  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:24:00  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:24:03  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:24:04  INFO      Step 10: waiting for Delete confirmation dialog…
+15:24:05  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+15:24:05  INFO      Waiting for Items sub-box to disappear…
+15:24:09  INFO      Items deleted.
+15:24:09  INFO      Collecting all direct children…
+15:24:09  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+15:24:11  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:24:12  INFO      Right-panel basket populated.
+15:24:12  INFO      Collection complete.
+15:24:12  INFO      Assigning basket to Kitting…
+15:24:12  INFO      Step 14: right-clicking right-panel basket…
+15:24:12  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:24:15  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:24:17  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:24:19  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+15:24:38  INFO      Step 15: dialog open — clicking OK…
+15:24:38  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+15:24:39  INFO      Waiting for Assign dialog to close…
+15:24:50  INFO      Assignment complete.
+15:24:50  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+15:24:50  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+15:24:52  INFO      Verification: counting bold 'Items' text nodes in canvas…
+15:24:52  INFO      Bold 'Items' node count: 1
+15:24:52  INFO      ✓ Verification passed for 511415-DG-GPB (Items count = 1).
+15:24:52  INFO      Save and Close…
+15:24:52  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt6:0:AP1:cb2  title=–  alt=–  aria=–
+15:24:54  INFO      Returned to search page.
+15:24:55  INFO      Opening Manage Work Definitions…
+15:24:55  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+15:24:56  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+15:24:57  INFO      Manage Work Definitions loaded.
+15:24:57  INFO      ✓  511415-DG-GPB complete.
+15:24:57  INFO      Item 5 / 6
+15:24:57  INFO      ──────────────────────────────────────────────────
+15:24:57  INFO      Processing: 511415-DG-GPC
+15:24:57  INFO      Searching for: 511415-DG-GPC
+15:24:57  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+15:24:58  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+15:24:59  INFO      Waiting for search results…
+15:25:06  INFO      Opening Main (version=1, prod_priority=1).
+15:25:06  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:1:cl1  title=–  alt=–  aria=–
+15:25:09  INFO      Work Definition editor loaded.
+15:25:09  INFO      Double-clicking Kitting operation…
+15:25:10  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+15:25:12  INFO      Kitting expanded.
+15:25:12  INFO      Checking for Items sub-box in Kitting…
+15:25:12  INFO      Items sub-box found – deleting.
+15:25:12  INFO      Step 9: clicking 'Done Collect' tick…
+15:25:12  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt7:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+15:25:13  INFO      Step 9: waiting for canvas to settle after tick click…
+15:25:16  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+15:25:16  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+15:25:20  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+15:25:20  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+15:25:20  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt7:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:25:23  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:25:25  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:25:26  INFO      Step 10: waiting for Delete confirmation dialog…
+15:25:26  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt7:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+15:25:27  INFO      Waiting for Items sub-box to disappear…
+15:25:30  INFO      Items deleted.
+15:25:30  INFO      Collecting all direct children…
+15:25:30  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+15:25:32  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:25:33  INFO      Right-panel basket populated.
+15:25:33  INFO      Collection complete.
+15:25:33  INFO      Assigning basket to Kitting…
+15:25:33  INFO      Step 14: right-clicking right-panel basket…
+15:25:33  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt7:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:25:36  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:25:38  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:25:40  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+15:25:57  INFO      Step 15: dialog open — clicking OK…
+15:25:57  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt7:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+15:25:58  INFO      Waiting for Assign dialog to close…
+15:26:09  INFO      Assignment complete.
+15:26:09  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+15:26:09  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt7:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+15:26:11  INFO      Verification: counting bold 'Items' text nodes in canvas…
+15:26:11  INFO      Bold 'Items' node count: 1
+15:26:11  INFO      ✓ Verification passed for 511415-DG-GPC (Items count = 1).
+15:26:11  INFO      Save and Close…
+15:26:11  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt7:0:AP1:cb2  title=–  alt=–  aria=–
+15:26:14  INFO      Returned to search page.
+15:26:15  INFO      Opening Manage Work Definitions…
+15:26:15  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+15:26:16  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+15:26:16  INFO      Manage Work Definitions loaded.
+15:26:16  INFO      ✓  511415-DG-GPC complete.
+15:26:16  INFO      Item 6 / 6
+15:26:16  INFO      ──────────────────────────────────────────────────
+15:26:16  INFO      Processing: 511613-DG-GPC
+15:26:16  INFO      Searching for: 511613-DG-GPC
+15:26:17  INFO        ► [Item field                    ]  tag=input     id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1:value00::content  title=–  alt=–  aria= Item
+15:26:18  INFO        ► [Search button                 ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:qryId1::search  title=–  alt=–  aria=–
+15:26:19  INFO      Waiting for search results…
+15:26:26  INFO      Opening Main (version=1, prod_priority=1).
+15:26:26  INFO        ► [Main link                     ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt2:0:AP1:AT2:_ATp:wdTbl:1:cl1  title=–  alt=–  aria=–
+15:26:29  INFO      Work Definition editor loaded.
+15:26:29  INFO      Double-clicking Kitting operation…
+15:26:30  INFO        ► [Kitting operation node        ]  tag=g         id=–  title=–  alt=–  aria=–
+15:26:32  INFO      Kitting expanded.
+15:26:32  INFO      Checking for Items sub-box in Kitting…
+15:26:32  INFO      Items sub-box found – deleting.
+15:26:32  INFO      Step 9: clicking 'Done Collect' tick…
+15:26:32  INFO        ► [Done Collect tick             ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt8:0:AP1:r1:0:sModBt  title=Collect  alt=–  aria=–
+15:26:32  INFO      Step 9: waiting for canvas to settle after tick click…
+15:26:35  INFO      Step 9a: clicking 'Not Collected' circle on Items…
+15:26:35  INFO        ► [Not Collected circle (Items)  ]  tag=image     id=–  title=–  alt=–  aria=–
+15:26:39  INFO      Circle state after click: /fscmUI/images/applcore/vin/qual_selectcheckblank_24.svg
+15:26:39  INFO      Step 9b: right-clicking left basket → Actions → Delete…
+15:26:39  INFO        ► [Left basket                   ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt8:0:AP1:r1:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:26:42  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:26:44  INFO        ► [menu:Delete                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:26:46  INFO      Step 10: waiting for Delete confirmation dialog…
+15:26:46  INFO        ► [Delete OK                     ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt8:0:AP1:r1:0:r8:0:cb1  title=–  alt=–  aria=–
+15:26:47  INFO      Waiting for Items sub-box to disappear…
+15:26:50  INFO      Items deleted.
+15:26:50  INFO      Collecting all direct children…
+15:26:50  INFO        ► [Item Structure top card       ]  tag=rect      id=–  title=–  alt=–  aria=–
+15:26:52  INFO        ► [Collect All Direct Children   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:26:53  INFO      Right-panel basket populated.
+15:26:53  INFO      Collection complete.
+15:26:53  INFO      Assigning basket to Kitting…
+15:26:53  INFO      Step 14: right-clicking right-panel basket…
+15:26:53  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt8:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:26:53  WARNING   Step 'assign_basket' attempt 1/3 failed: Message: The element with the reference 40120169-9f6f-4bc2-88fe-2acb4bf60b73 is stale; either its node document is not the active document, or it is no longer connected to the DOM; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5
+StaleElementReferenceError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:814:5
+getKnownElement@chrome://remote/content/marionette/json.sys.mjs:412:11
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:270:20
+cloneObject/result<@chrome://remote/content/marionette/json.sys.mjs:53:52
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:53:25
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+cloneObject@chrome://remote/content/marionette/json.sys.mjs:59:24
+deserializeJSON@chrome://remote/content/marionette/json.sys.mjs:298:16
+json.deserialize@chrome://remote/content/marionette/json.sys.mjs:302:10
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:174:30
+
+15:26:55  INFO      Step 14: right-clicking right-panel basket…
+15:26:55  INFO        ► [Right basket                  ]  tag=img       id=_FOpt1:_FOr1:0:_FONSr2:0:MAt8:0:AP1:r3:0:basketImgLink::icon  title=Collected Items  alt=Collected Items  aria=–
+15:26:58  INFO        ► [menu:Actions                  ]  tag=td        id=–  title=–  alt=–  aria=–
+15:27:00  INFO        ► [menu:Assign                   ]  tag=td        id=–  title=–  alt=–  aria=–
+15:27:02  INFO      Step 15: waiting for 'Assign Operation Items' dialog to open…
+15:27:15  INFO      Step 15: dialog open — clicking OK…
+15:27:15  INFO        ► [Assign dialog OK              ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt8:0:AP1:r3:0:r22:0:cb3  title=–  alt=–  aria=–
+15:27:16  INFO      Waiting for Assign dialog to close…
+15:27:27  INFO      Assignment complete.
+15:27:27  INFO      Verification: clicking 'Expand All' to reveal all sub-panels…
+15:27:27  INFO        ► [Expand All                    ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MAt8:0:AP1:r1:0:cil02  title=Expand All  alt=–  aria=–
+15:27:28  INFO      Verification: counting bold 'Items' text nodes in canvas…
+15:27:28  INFO      Bold 'Items' node count: 1
+15:27:28  INFO      ✓ Verification passed for 511613-DG-GPC (Items count = 1).
+15:27:28  INFO      Save and Close…
+15:27:28  INFO        ► [Save and Close                ]  tag=button    id=_FOpt1:_FOr1:0:_FONSr2:0:MAt8:0:AP1:cb2  title=–  alt=–  aria=–
+15:27:31  INFO      Returned to search page.
+15:27:32  INFO      Opening Manage Work Definitions…
+15:27:32  INFO        ► [Favorites star                ]  tag=a         id=_FOpt1:_UISfavIconu  title=Favorites and Recent Items  alt=–  aria=–
+15:27:32  INFO        ► [Manage Work Definitions       ]  tag=a         id=_FOpt1:_FOr1:0:_FONSr2:0:MainAreaTab2::disAcr  title=–  alt=–  aria=–
+15:27:33  INFO      Manage Work Definitions loaded.
+15:27:33  INFO      ✓  511613-DG-GPC complete.
+15:27:33  INFO      ============================================================
+15:27:33  INFO      RUN SUMMARY
+15:27:33  INFO        Successful   : 6
+15:27:33  INFO        Skipped      : 0
+15:27:33  INFO        Needs review : 0
+15:27:33  INFO      ============================================================
+15:27:33  INFO      No exceptions to export.
